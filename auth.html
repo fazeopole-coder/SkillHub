@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logowanie — Skill Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" style="color:inherit;text-decoration:none;">SKILL HUB</a>
+      <nav class="nav-links">
+        <a href="index.html#oferty">Oferty</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-wrap">
+    <form class="auth-card" onsubmit="event.preventDefault(); alert('Podłącz ten formularz do swojego API / AuthMe.');">
+      <h1>Panel gracza</h1>
+      <p>Szablon ekranu logowania pod integrację z AuthMe lub własnym backendem.</p>
+      <div class="field">
+        <label for="user">Login lub e-mail</label>
+        <input id="user" type="text" required placeholder="np. xany" />
+      </div>
+      <div class="field">
+        <label for="pass">Hasło</label>
+        <input id="pass" type="password" required placeholder="••••••••" />
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Zaloguj się</button>
+    </form>
+  </main>
+</body>
+</html>
